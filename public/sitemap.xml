@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://picsinfo.in/</loc></url>
+  <url><loc>https://picsinfo.in/services/</loc></url>
+  <url><loc>https://picsinfo.in/packages/</loc></url>
+  <url><loc>https://picsinfo.in/how-we-work/</loc></url>
+  <url><loc>https://picsinfo.in/industries/</loc></url>
+  <url><loc>https://picsinfo.in/about/</loc></url>
+  <url><loc>https://picsinfo.in/contact/</loc></url>
   <url><loc>https://picsinfo.in/services/factory-licence-kerala/</loc></url>
   <url><loc>https://picsinfo.in/services/pollution-control-board-consent-kerala/</loc></url>
   <url><loc>https://picsinfo.in/services/fire-noc-kerala/</loc></url>

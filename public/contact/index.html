@@ -19,9 +19,9 @@ h1,h2,h3{font-family:Montserrat,system-ui,sans-serif}
 
 <style>
 html{scroll-behavior:smooth}
-.mbar{display:none}
+.backbtn{display:inline-flex;align-items:center;gap:4px;text-decoration:none;font-weight:700;font-size:14px;color:#0B3D7A!important;border:1.5px solid #C5D3E3;border-radius:999px;padding:8px 14px 8px 8px;background:#fff;font-family:Montserrat,system-ui,sans-serif}.backbtn:hover{border-color:#0B3D7A}.mbar{display:none}
 @media (max-width:720px){
-body{padding-bottom:76px}
+body{padding-bottom:76px}header{position:relative}.backbtn{position:absolute;left:10px;top:12px;padding:6px 10px 6px 6px;font-size:13px}
 header>div{padding:6px 14px!important;flex-wrap:nowrap!important}
 header>div{justify-content:center!important;padding:8px 12px 0!important;flex-direction:column;gap:4px!important}
 header img{height:54px!important;width:auto!important}
@@ -75,7 +75,7 @@ footer>div{padding:24px 18px!important;flex-direction:column;gap:8px!important;f
 <div style="font-family: Inter, system-ui, sans-serif; color: #10233F; width: 100%; box-sizing: border-box">
 <header style="background: #fff; border-bottom: 1px solid #E3EAF3">
 <div style="max-width: 1240px; margin: 0 auto; padding: 10px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
-<a href="/" style="display: block"><img src="/logo-wide.jpg" alt="Planright Industrial Consultancy Services (PICS)" style="height: 66px; width: auto; display: block"></a>
+<div style="display: flex; align-items: center; gap: 16px"><a class="backbtn" href="/" onclick="if(document.referrer&&document.referrer.indexOf(location.host)!==-1&&history.length>1){history.back();return false;}" aria-label="Go back"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>Back</a><a href="/" style="display: block"><img src="/logo-wide.jpg" alt="Planright Industrial Consultancy Services (PICS)" style="height: 66px; width: auto; display: block"></a></div>
 <nav style="display: flex; flex-wrap: wrap; align-items: center; gap: 22px; font-weight: 600; font-size: 15px"><a href="/" style="text-decoration: none; color: #10233F">Home</a><a href="/industries/" style="text-decoration: none; color: #10233F">Industries We Serve</a><a href="/services/" style="text-decoration: none; color: #10233F">Services</a><a href="/packages/" style="text-decoration: none; color: #10233F">Packages</a><a href="/how-we-work/" style="text-decoration: none; color: #10233F">How we work</a><a href="/about/" style="text-decoration: none; color: #10233F">Why PICS</a><a href="/contact/" style="text-decoration: none; color: #2E7D32">Contact</a><a class="navcall" href="tel:+919188897973" style="text-decoration: none; background: #2E7D32; color: #fff; padding: 11px 20px; border-radius: 999px">Call 91888 97973</a></nav>
 </div>
 </header>

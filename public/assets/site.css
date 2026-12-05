@@ -5,7 +5,7 @@ a{color:#0B3D7A}a:hover{color:#2E7D32}
 header{border-bottom:1px solid #E3EAF3;background:#fff}
 header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:6px 20px}
 header img{height:62px;width:auto;display:block}
-header nav{display:flex;gap:22px;font-weight:600;font-size:15px;align-items:center}
+header nav{display:flex;gap:18px;font-weight:600;font-size:14.5px;align-items:center;flex-wrap:wrap}header nav a{white-space:nowrap}
 header nav a{text-decoration:none;color:#10233F}
 .btn{display:inline-block;text-decoration:none;font-weight:700;padding:13px 24px;border-radius:999px;font-family:Montserrat,sans-serif}
 .btn-g{background:#2E7D32;color:#fff!important}.btn-o{border:2px solid #9BDB96;color:#fff!important}
@@ -30,9 +30,9 @@ summary{font-weight:700;cursor:pointer;color:#0B3D7A}
 .band{background:#EAF6EB;padding:44px 0;text-align:center}.band h2{margin-bottom:10px}
 footer{background:#072B57;color:#B9CDE6;font-size:14px;padding:28px 0}
 footer a{color:#9BDB96}footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
-.mbar{display:none}
+.backbtn{display:inline-flex;align-items:center;gap:4px;text-decoration:none;font-weight:700;font-size:14px;color:#0B3D7A!important;border:1.5px solid #C5D3E3;border-radius:999px;padding:8px 14px 8px 8px;background:#fff;font-family:Montserrat,system-ui,sans-serif}.backbtn:hover{border-color:#0B3D7A}.mbar{display:none}
 @media(max-width:720px){
- body{padding-bottom:76px}header .wrap{justify-content:center;flex-direction:column;gap:4px;padding:8px 12px 0}header img{height:54px}header nav{width:100%;overflow-x:auto;flex-wrap:nowrap;gap:20px;font-size:14px;padding:6px 4px 10px}header nav a{white-space:nowrap}header nav .btn{display:none}
+ body{padding-bottom:76px}header{position:relative}.backbtn{position:absolute;left:10px;top:12px;padding:6px 10px 6px 6px;font-size:13px}header .wrap{justify-content:center;flex-direction:column;gap:4px;padding:8px 12px 0}header img{height:54px}header nav{width:100%;overflow-x:auto;flex-wrap:nowrap;gap:20px;font-size:14px;padding:6px 4px 10px}header nav a{white-space:nowrap}header nav .btn{display:none}
  .hero{padding:32px 0 40px}.hero h1{font-size:28px}.hero p{font-size:15.5px}
  .cta .btn{flex:1 1 100%;text-align:center}
  main section{padding:32px 0}main h2{font-size:22px}
